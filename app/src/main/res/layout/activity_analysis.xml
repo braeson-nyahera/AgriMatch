@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blue_waves_background"
+    tools:context=".activities.AnalysisActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="5dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="60dp"
+                android:padding="8dp"
+                tools:listitem="@layout/item_crop_match"/>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_back_arrow"
+        android:padding="5dp"
+        app:tint="?attr/iconTint" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal">
+
+        <!--Review Button-->
+        <Button
+            android:id="@+id/conditionsBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:text="Review"
+            android:textColor="?attr/colorPrimary"
+            android:background="@drawable/button_background_rounded"
+            android:textSize="15dp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-light"
+            android:layout_weight="1"/>
+
+        <!--Modify Button-->
+        <Button
+            android:id="@+id/modifyBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:text="Modify"
+            android:textColor="?attr/colorPrimary"
+            android:background="@drawable/button_background_rounded"
+            android:textSize="15dp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-light"
+            android:layout_weight="1"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/blue_waves_background"
+    tools:context=".activities.SplashActivity">
+
+    <ImageView
+        android:id="@+id/iconIv"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="150dp"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/alvaro"/>
+
+    <TextView
+        android:id="@+id/tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/iconIv"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true"
+        android:text="AgriMatch"
+        android:textSize="30dp"
+        android:fontFamily="sans-serif-light"
+        android:textColor="?attr/colorSecondary"/>
+
+    <TextView
+        android:id="@+id/tv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv1"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true"
+        android:text="Powered by Alvaro"
+        android:textSize="15dp"
+        android:fontFamily="sans-serif-light"
+        android:textColor="?attr/colorSecondary"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/tv2"
+        android:layout_centerHorizontal="true"
+        style="?android:attr/progressBarStyleSmall"
+        android:indeterminateTint="?attr/colorSecondary"/>
+
+</RelativeLayout>
